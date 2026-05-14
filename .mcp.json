@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ctradermcp": {
+      "command": "node",
+      "args": ["/home/orglobal/Dev/claude-trader/ctradermcp/src/server.js"],
+      "env": {
+        "CDP_HOST": "localhost",
+        "CDP_PORT": "9222"
+      }
+    }
+  }
+}
